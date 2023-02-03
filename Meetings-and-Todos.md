@@ -10,9 +10,11 @@
       * TO DO:
          * Temporal dynamic topo just on theta in FBA, and topo just in alpha for both SA and FBA
          * Then, preselect elec based on decoding topo and then look at the time course of alpha and theta
+         * **In the end, these topos & timecourses will just be for illustration because we only wanted to identify frequencies and electrodes in ISI1 using decoding**
 
    * During the target period (ISI2): 
       * "Decoding is an agnostic way to see when & where attentional focus types are represented”
       * TO DO:
          * Temporal dynamic topo just on theta for FBA and topo just in alpha for both SA and FBA
          * Preselect elec based on decoding topo and then look at the time course of alpha and theta
+         * **the goal here will be to test whether theta and alpha 1) do predict behavioral performance and 2) whether they follow different or similar dynamics in valid and invalid trials**
