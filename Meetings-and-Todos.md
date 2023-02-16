@@ -1,6 +1,6 @@
-24/01/23
+## 24/01/23
 
-## Compare Endogenous Spatial and Feature-based attention: in particular their temporal dynamics
+### Compare Endogenous Spatial and Feature-based attention: in particular their temporal dynamics
 
    * Same participants doing both tasks; same trial sequence. The only thing that changes is the instruction.
    * During cue-to-target period (ISI1): we (1) can decode the attentional meaning of the cue, and (2) “the attentional meaning” was periodically decoded at alpha for SPATIAL and theta and alpha for FEATURE.
@@ -18,3 +18,21 @@
          * Temporal dynamic topo just on theta for FBA and topo just in alpha for both SA and FBA
          * Preselect elec based on decoding topo and then look at the time course of alpha and theta
          * **the goal here will be to test whether theta and alpha 1) do predict behavioral performance and 2) whether they follow different or similar dynamics in valid and invalid trials**
+
+
+
+
+## 16/02/23
+
+* ISI2
+   * Need to do contrasts in ISI2 because no good baseline
+   * Plot topos of valid vs invalid for theta
+   * For theta & alpha:
+      * flip topos so that the target is always on the left hemifield
+
+   * Elec selection
+      * ... discuss more but based on act patterns in ISI1
+
+
+
+
