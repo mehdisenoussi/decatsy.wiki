@@ -34,5 +34,15 @@
       * ... discuss more but based on act patterns in ISI1
 
 
+## 24/02/23
+
+* ISI2
+   * Separate cues to have meaningful flipped topographies (the goal is to be able to say "target is left")
+
+* ISI1
+   * Get back to activation patterns
+      * check whether the electrodes were flipped for groups, if not flip them (check also what class1/2 is in classif)
+      * time courses of the 2-3 clusters (prior: [Cz, FCz], [Parietal (left and right?)], [Occip (left and right?)])
+
 
 
