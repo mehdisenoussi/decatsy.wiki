@@ -45,4 +45,12 @@
       * time courses of the 2-3 clusters (prior: [Cz, FCz], [Parietal (left and right?)], [Occip (left and right?)])
 
 
+## 13/03/23
 
+* ISI2
+    * Check how electrodes were selected in topos of ISI1 classif (to make sure we can motivate the use of these electrodes)
+    * from these topos we can see (and later numerically support) that there is a frontal cluster: Cz, C1, C2, FCz, FC1, FC2, Fz
+    * we take the occipito-parietal electrodes from the alpha lat: ... to have the same number of elecs per ROI, we exclude CP1 & CP2 because they're the closest to the frontal cluster AND they're probably (to check) the weaker alpha lat effect
+    * Once we have the clusters (for FBA & SA, AND alpha & theta):
+         * frontal: invalid - valid
+         * occi-par: avg targets & distr separately, and plot target_inval-val & distr_inval-val
