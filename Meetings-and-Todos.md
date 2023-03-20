@@ -54,3 +54,10 @@
     * Once we have the clusters (for FBA & SA, AND alpha & theta):
          * frontal: invalid - valid
          * occi-par: avg targets & distr separately, and plot target_inval-val & distr_inval-val
+
+
+## 20/03/23
+
+faire diff entre SA-FBA pour chacun des clusters fronto et occip-pariet en theta pour voir si en effet il y a une diff sign entre SA et FBA et si le timing de quand ces diffs apparaisset est intéressant (plus tot pour le distracteur qu'en frontal???)
+
+aussi, cluster test against 0
