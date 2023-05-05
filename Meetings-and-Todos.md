@@ -61,3 +61,10 @@
 faire diff entre SA-FBA pour chacun des clusters fronto et occip-pariet en theta pour voir si en effet il y a une diff sign entre SA et FBA et si le timing de quand ces diffs apparaisset est intéressant (plus tot pour le distracteur qu'en frontal???)
 
 aussi, cluster test against 0
+
+
+## 05/05/23
+
+* re-do ISI2 spectral analyses with participant's specific peaks (from ISI1 FOOOF) in ISI2 (theta & Alpha)
+* make a (generalized) linear-mixed model to predict (accuracy) reaction time with main correl amplitude to behav perf, and considering validity and attentional mode (FBA vs SA) as covariates
+
