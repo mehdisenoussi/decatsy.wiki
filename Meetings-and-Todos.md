@@ -66,5 +66,6 @@ aussi, cluster test against 0
 ## 05/05/23
 
 * re-do ISI2 spectral analyses with participant's specific peaks (from ISI1 FOOOF) in ISI2 (theta & Alpha)
+    * Looks good! Let's keep these analyses with observers' individual frequencies!
 * make a (generalized) linear-mixed model to predict (accuracy) reaction time with main correl amplitude to behav perf, and considering validity and attentional mode (FBA vs SA) as covariates
 
