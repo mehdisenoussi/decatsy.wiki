@@ -69,3 +69,6 @@ aussi, cluster test against 0
     * Looks good! Let's keep these analyses with observers' individual frequencies!
 * make a (generalized) linear-mixed model to predict (accuracy) reaction time with main correl amplitude to behav perf, and considering validity and attentional mode (FBA vs SA) as covariates
 * check frequency doubling decoding paper (misc_papers/methods/classif)
+
+* remake topos to find the right granularity to see the frontal ones in both attentional modes
+* find alpha lat ISI1 script and figure
