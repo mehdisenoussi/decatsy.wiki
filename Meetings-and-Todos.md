@@ -72,3 +72,11 @@ aussi, cluster test against 0
 
 * remake topos to find the right granularity to see the frontal ones in both attentional modes
 * find alpha lat ISI1 script and figure
+
+
+## 22/05/23
+
+* do LMEs on average per participant (4 lines per pp SA-valid, SA-inval, etc.)
+* find a way to plot these results
+* SEND THE STUFF TO LAURA/LAURIE (alpha lat last figure & try better steps for classif topos)
+
