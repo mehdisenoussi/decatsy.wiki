@@ -80,3 +80,12 @@ aussi, cluster test against 0
 * find a way to plot these results
 * SEND THE STUFF TO LAURA/LAURIE (alpha lat last figure & try better steps for classif topos)
 
+## 26/05/23
+* play with params for LME (time window etc.)
+* make figure alpha lat end interval ISI2
+* find alpha lat ISI1 (see above)
+* play with act pats topos
+* make nice figure theta front distr target
+* make behav figure LME (see scrnshot)
+* send all of figures in svg
+
