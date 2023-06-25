@@ -89,3 +89,17 @@ aussi, cluster test against 0
 * make behav figure LME (see scrnshot)
 * send all of figures in svg
 
+
+## 25/06/23
+* rationale for selecting the clusters: generally we wanted to have equal-size, non-overlapping clusters
+    * occipito-parietal: we took the alpha-lat cluster (and removed the only overlapping electrode with the frontal cluster). This cluster comprised 7 electrodes on each side, for illustration the left side cluster was composed of: CP3, P1, P3, P5, P7, PO3, PO7.
+    * frontal:
+        * We computed the activation patterns (actpats) for the ISI1 classification (see XXX et al 2015).
+        * We convolved the actpats time-courses with a gaussian kernel (mu=0 and sigma=3) to lessen actpats noise. The kernel was trimmed at 4*sigma, i.e. for each time point twelve time points preceding, and following it were affected by the convolution, i.e. a 125ms temporal window.
+        * We downsampled the actpats to 50Hz to reduce the size of the dataset for the statistical analysis.
+        * We ran a spatio-temporal cluster test (i.e. electrodes through time, 1024 permutations) for each attention type separately. These tests yielded activation clusters and corresponding p-values that represented consistent activations across participants.
+        * We selected the most significant cluster (associated with the lowest p-value). For FBA, the cluster was significantly different from 0 (p=0.0254). For SA, the cluster was not significant (p=0.1055).
+        * We selected electrodes that were present in both FBA and SA clusters.
+        * Finally, to equate the number of electrodes between parieto-occipital and frontal clusters we selected electrodes at the center of the "common electrodes" cluster and rejected electrode CP1 and CP2 which appeared in both alpha-lat and activation patterns' clusters.
+        * This yielded a cluster of 7 fronto-central electrodes: Cz, C1, C2, FCz, FC1, FC2 and Fz.
+
