@@ -103,3 +103,4 @@ aussi, cluster test against 0
         * Finally, to equate the number of electrodes between parieto-occipital and frontal clusters we selected electrodes at the center of the "common electrodes" cluster and rejected electrode CP1 and CP2 which appeared in both alpha-lat and activation patterns' clusters.
         * This yielded a cluster of 7 fronto-central electrodes: Cz, C1, C2, FCz, FC1, FC2 and Fz.
 
+* Activation patterns (on Figure 2): We plotted the first 1200ms to keep the inset visible and because it encompasses the largest classification accuracies. We plotted the T-value (against zero) across all participants.
