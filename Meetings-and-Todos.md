@@ -104,3 +104,10 @@ aussi, cluster test against 0
         * This yielded a cluster of 7 fronto-central electrodes: Cz, C1, C2, FCz, FC1, FC2 and Fz.
 
 * Activation patterns (on Figure 2): We plotted the first 1200ms to keep the inset visible and because it encompasses the largest classification accuracies. We plotted the T-value (against zero) across all participants.
+
+
+## 20/09/23
+* Faire ratio RT/acc et LME sur ça
+* Faire figure (e.G. nuage de points) pour représenter relation entre theta amp et ratio perf
+* OR plot les coef de regressionn du LME (e.g. fig 1B)
+
