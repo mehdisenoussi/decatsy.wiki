@@ -111,3 +111,6 @@ aussi, cluster test against 0
 * Faire figure (e.G. nuage de points) pour représenter relation entre theta amp et ratio perf
 * OR plot les coef de regressionn du LME (e.g. fig 1B)
 
+## 06/10/23
+* refaire acc-lme avec probit pour tous clusters (hopefully better interactions etc.)
+* 
