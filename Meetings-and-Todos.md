@@ -113,4 +113,8 @@ aussi, cluster test against 0
 
 ## 06/10/23
 * refaire acc-lme avec probit pour tous clusters (hopefully better interactions etc.)
+
+
+## 09/10/23
+* faire correlation RT/acc/theta et faire plot correl avec conf interval (genre courbes) et regression lineaire
 * 
