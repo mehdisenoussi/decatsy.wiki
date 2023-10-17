@@ -118,3 +118,8 @@ aussi, cluster test against 0
 ## 09/10/23
 * faire correlation RT/acc/theta et faire plot correl avec conf interval (genre courbes) et regression lineaire
 * 
+
+
+## 17/10/23
+* faire subplots SA-FBA/front-distr-taarget avec ligne de regr RT-theta invalid (genre rouge) et valid (genre vert)
+* 
