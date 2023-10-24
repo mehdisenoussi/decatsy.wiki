@@ -123,5 +123,11 @@ aussi, cluster test against 0
 ## 17/10/23
 * faire subplots SA-FBA/front-distr-taarget avec ligne de regr RT-theta invalid (genre rouge) et valid (genre vert)
 * faire "ERP" theta FBA-SA separately, to see whether we do have an increase in theta amp from ISI1 in FBA, which could explains why it doesn't move in ISI2 invalid (so 4 curves, FBA-valid, FBA-invalid, etc.)
-* check panel 3D on what analysis was this done (probably valid and innvalid together right?)
+* check panel 3D on what analysis was this done (probably valid and invalid together right?): YES TOGETHER
 * vérifier si freq theta individuelle ou bande theta pour Figures 3 et 4
+
+
+## 24/10/23
+* faire baseline erp theta correctement
+* faire plot behav-theta
+
