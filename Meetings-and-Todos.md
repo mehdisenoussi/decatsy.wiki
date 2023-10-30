@@ -127,7 +127,17 @@ aussi, cluster test against 0
 * vérifier si freq theta individuelle ou bande theta pour Figures 3 et 4
 
 
-## 24/10/23
+## 24/10/23 
 * faire baseline erp theta correctement
 * faire plot behav-theta
 
+
+## 30/10/23
+
+* something weird is happening with the theta-behav plots
+    * these plots represent the theta (by cluster) - RT relationship, separately by attention mode and validity
+    * the theta-RT correlations look more or less ok (except for frontal SBA where more theta leads to higher RTs...)
+    * but the interactions (between valid and invalid) do not match with LME results
+    * IT MIGHT ALL MAKE SENSE:
+        * the validity effect in the LME is not interesting (we already saw it in sanity check) and can't be seen here (except in the distributions)
+        * the theta*validity interactions would require us to combine SA and FBA data in order to see the (almost) significant effects in distr and target clusters
