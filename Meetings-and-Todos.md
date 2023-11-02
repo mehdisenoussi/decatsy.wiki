@@ -141,3 +141,10 @@ aussi, cluster test against 0
     * IT MIGHT ALL MAKE SENSE:
         * the validity effect in the LME is not interesting (we already saw it in sanity check) and can't be seen here (except in the distributions)
         * the theta*validity interactions would require us to combine SA and FBA data in order to see the (almost) significant effects in distr and target clusters
+
+
+## 02/11/23
+
+* re-do full trial analysis baselined with 2 curves per cluster from -200-2000: FBA (valid & invalid) & SA (val & inval)
+    * the goal is: "more theta in FBA?"
+* write mat&meth
